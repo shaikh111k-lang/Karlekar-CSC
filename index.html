@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>कारलेकर मल्टी सर्व्हिसेस - आपले सरकार सेवा केंद्र (CSC)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Nirmala UI', 'Noto Sans Devanagari', 'Segoe UI', sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #004aad, #0073e6);
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 6px;
+        }
+        header p {
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+        .csc-badge {
+            display: inline-block;
+            background-color: #ff6600;
+            color: white;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+        nav {
+            background-color: #003380;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 10px 5px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 18px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #ff9900;
+            border-radius: 4px;
+        }
+        .hero {
+            background-color: #e6f0ff;
+            text-align: center;
+            padding: 45px 20px;
+            border-bottom: 3px solid #004aad;
+        }
+        .hero h2 {
+            color: #004aad;
+            font-size: 1.85rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto 22px;
+            font-size: 1.05rem;
+        }
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ff6600;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .btn-whatsapp {
+            background-color: #25D366;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            color: #004aad;
+            font-size: 1.7rem;
+            margin-bottom: 28px;
+            border-bottom: 2px solid #ff6600;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .center-align {
+            text-align: center;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service-card {
+            background: white;
+            padding: 22px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            border-top: 4px solid #004aad;
+        }
+        .service-card h3 {
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 22px;
+        }
+        .gallery-item {
+            background: white;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 6px;
+        }
+        .gallery-item p {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #004aad;
+            font-size: 1.05rem;
+        }
+        .contact-box {
+            background: white;
+            padding: 28px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+        }
+        .contact-info h3 {
+            color: #004aad;
+            margin-bottom: 14px;
+            font-size: 1.35rem;
+        }
+        .contact-info p {
+            margin-bottom: 12px;
+            font-size: 1.05rem;
+        }
+        .contact-info a {
+            color: #004aad;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 14px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .contact-form button {
+            background-color: #004aad;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            width: 100%;
+        }
+        .contact-form button:hover {
+            background-color: #003380;
+        }
+        footer {
+            background-color: #00264d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>कारलेकर मल्टी सर्व्हिसेस</h1>
+        <p>आपले सरकार सेवा केंद्र | महा-डीबीटी (MahaDBT) व आधार सेवा केंद्र</p>
+        <div class="csc-badge">CSC ID: 653746770010</div>
+    </header>
+
+    <nav>
+        <a href="#home">मुख्यपृष्ठ</a>
+        <a href="#services">आमच्या सेवा</a>
+        <a href="#gallery">फोटो गॅलरी</a>
+        <a href="#contact">संपर्क</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>कारलेकर मल्टी सर्व्हिसेस मध्ये आपले स्वागत आहे</h2>
+        <p>कारला, ता. उमरी, जि. नांदेड येथील विश्वासार्ह डिजिटल सेवा केंद्र. सर्व शासकीय दाखले, ऑनलाईन अर्ज, बँकिंग व झेरॉक्स सेवा एकाच छताखाली.</p>
+        <div class="btn-group">
+            <a href="tel:+919067863295" class="btn">कॉल करा: 9067863295</a>
+            <a href="https://wa.me/919067863295" target="_blank" class="btn btn-whatsapp">WhatsApp वर संपर्क साधा</a>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <div class="center-align">
+            <h2 class="section-title">आमच्या सेवा</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>शासकीय दाखले व प्रमाणपत्रे</h3>
+                <p>उत्पन्न दाखला, जात प्रमाणपत्र, रहिवासी दाखला, EWS प्रमाणपत्र, नॉन-क्रिमीलेअर, जन्म व विवाह नोंदणी दाखले.</p>
+            </div>
+            <div class="service-card">
+                <h3>ओळखपत्रे व कार्ड सेवा</h3>
+                <p>पॅन कार्ड (नवीन व दुरुस्ती), मतदान कार्ड, ई-श्रम कार्ड, आयुष्मान भारत हेल्थ कार्ड आणि स्मार्ट कार्ड प्रिंटिंग.</p>
+            </div>
+            <div class="service-card">
+                <h3>शेतकरी व रेशन कार्ड सेवा</h3>
+                <p>रेशन कार्ड उतारा व ई-केवायसी, डिजिटल स्वाक्षरी सातबारा (7/12), नक्कल उतारा, पीक विमा व पीएम-किसान नोंदणी.</p>
+            </div>
+            <div class="service-card">
+                <h3>महा-डीबीटी व शिष्यवृत्ती</h3>
+                <p>MahaDBT शेतकरी योजना अर्ज, विद्यार्थ्यांचे शिष्यवृत्ती फॉर्म, शासकीय भरती अर्ज व परीक्षा फॉर्म.</p>
+            </div>
+            <div class="service-card">
+                <h3>बँकिंग व आधार सेवा</h3>
+                <p>आधार आधारित पैसे काढणे (AePS), बँक शिल्लक तपासणी, मनी ट्रान्सफर आणि वीज बिल भरणा.</p>
+            </div>
+            <div class="service-card">
+                <h3>झेरॉक्स व प्रिंटिंग</h3>
+                <p>कलर व ब्लॅक-अँड-व्हाईट झेरॉक्स, प्रिंटआउट, लॅमिनेशन, स्कॅनिंग आणि पासपोर्ट साईझ फोटो.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="container">
+        <div class="center-align">
+            <h2 class="section-title">फोटो गॅलरी</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="1000246296.png" alt="कारलेकर मल्टी सर्व्हिसेस समोरील दृश्य">
+                <p>कारलेकर मल्टी सर्व्हिसेस - कारला</p>
+            </div>
+            <div class="gallery-item">
+                <img src="1000246336.jpg" alt="आपले सरकार सेवा केंद्र आतील कक्ष">
+                <p>आपले सरकार सेवा केंद्र व ग्राहक कक्ष</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <div class="center-align">
+            <h2 class="section-title">संपर्क माहिती</h2>
+        </div>
+        <div class="contact-box">
+            <div class="contact-info">
+                <h3>आमच्याशी संपर्क साधा</h3>
+                <p><strong>केंद्राचे नाव:</strong> कारलेकर मल्टी सर्व्हिसेस</p>
+                <p><strong>प्रोप्रा. / संचालक:</strong> गौस चांदसाब शेख</p>
+                <p><strong>CSC ID:</strong> 653746770010</p>
+                <p><strong>संपर्क क्रमांक / WhatsApp:</strong> <a href="tel:+919067863295">9067863295</a></p>
+                <p><strong>पत्ता:</strong> कारला, ता. उमरी, जि. नांदेड - 431807</p>
+                <p><strong>वेळ:</strong> सोमवार ते शनिवार (सकाळी ९:३० ते संध्याकाळी ७:००)</p>
+            </div>
+            <div class="contact-form">
+                <h3>चौकशी / संदेश पाठवा</h3>
+                <form onsubmit="alert('धन्यवाद! तुमची चौकशी नोंदवली गेली आहे. कृपया 9067863295 वर कॉल किंवा WhatsApp करा.'); return false;">
+                    <input type="text" placeholder="तुमचे पूर्ण नाव" required>
+                    <input type="tel" placeholder="तुमचा मोबाईल क्रमांक" required>
+                    <input type="text" placeholder="आवश्यक सेवा (उदा. सातबारा, पॅन कार्ड, दाखला)" required>
+                    <textarea rows="4" placeholder="तुमचा संदेश येथे लिहा..."></textarea>
+                    <button type="submit">माहिती पाठवा</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 कारलेकर मल्टी सर्व्हिसेस, कारला (ता. उमरी, जि. नांदेड). सर्व हक्क राखीव.</p>
+    </footer>
+
+</body>
+</html>
